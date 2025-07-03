@@ -23,6 +23,9 @@ To install the add-on in Blender:
 
 To view the N-Panel containing the primary Add-On functions, **press N** when the mouse is in the 3D Viewport. Or, press the sideways arrow at the upper right-hand corner of the viewport.
 
+For a video walkthrough, check out [BL-Vision Walkthrough](https://youtu.be/RpkObzZebEw?si=HOy2GaxOPvOS5cUb)
+This video also shows a briefer overview on workflow: [Chaotic Scene Walkthrough](https://youtu.be/NmfPzO0wyBc?si=RwXNxVE2NTZ2v6Vw&t=199)
+
 ### General Workflow
 The general workflow is from top-to-bottom on the UI. Specific steps are as follows:
 
