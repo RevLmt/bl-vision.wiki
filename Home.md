@@ -47,5 +47,15 @@ The general workflow is from top-to-bottom on the UI. Specific steps are as foll
    - Alternatively, one can also choose specific folders for labels and images. **Note** I don't use this functionality much yet. So, if you find problems, please create a discussion or post an issue.
 
 
+## Updating Add-On
+Comes with an updater inside of the Blender GUI. Any new releases will be available there. No need to go to GitHub to download the latest release. 
+
+To update:
+1. Go to Preferences
+2. Go to Add-Ons
+3. Expand the tab for bl-vision
+4. Click check for updates
+
+
 
 
