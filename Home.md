@@ -4,7 +4,7 @@ Welcome to the bl-vision wiki!
 
 To install the add-on in Blender:
 
-1. Clone or download this repository as a ZIP file.
+1. **Download the latest Release as a ZIP file.**
 2. Open Blender (version 4.2 or higher).
 3. Go to **Edit > Preferences**.
 
