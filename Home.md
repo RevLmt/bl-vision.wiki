@@ -1,4 +1,4 @@
-Welcome to the bl-vision wiki!
+Welcome to the bl-vision wiki! Be sure to check out the ![Getting Started](https://github.com/RevLmt/bl-vision/wiki/Getting-Started) section of the wiki to learn how to use the tool.
 
 ## Installation
 
