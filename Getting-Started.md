@@ -44,7 +44,15 @@ There exist two (2) methods currently for Ray Cast:
 1. Origin (Fast)
 2. Projected Mesh (Accurate)
 
-Details of these will be be covered in another section.
+#### Origin
+A single ray is shot at the "origin" of your model. If the ray hits the object mesh, it will be counted as visible. If the ray hits another object first, your object will be considered occluded.
+
+This is based on where you set the origin, which you'll need to be wary of (as it is easy to change in Blender). To set the origin back to the center of the geometry for an object: select the object in Object Mode, right-click, select Set Origin, and choose Origin to Geometry.
+
+#### Projected Mesh
+This method projects the mesh onto a single plane, that is perpendicular to your camera view. Rays are shot at every node on this projected mesh. The user chooses the proportion of the mesh that must be intersected. If that proportion is met, the object is counted as visible. If not, it is counted as occluded. 
+
+Depending on how dense your mesh is, this can be a slow process. However, it works much better for complex-shaped objects and large objects (where the origin is not a good representation of object visibility). Large being relative to the camera's view of the object.
 
 ### 3. Save Panel
 
